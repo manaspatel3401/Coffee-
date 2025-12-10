@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Your Cart - Coffee Haven</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <h1>Coffee Haven</h1>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main class="cart-page">
+  <h2>Your Cart</h2>
+  <div id="cart-items" class="cart-items"></div>
+
+  <div class="cart-summary">
+    <div>
+      <strong>Subtotal:</strong> ₹<span id="subtotal">000</span>
+    </div>
+    <div>
+      <strong>Tax (6%):</strong> ₹<span id="tax">000</span>
+    </div>
+    <div>
+      <strong>Total:</strong> ₹<span id="total-price">000</span>
+    </div>
+
+    <div class="cart-actions">
+      <button class="btn" onclick="clearCart()">Clear Cart</button>
+      <button class="btn primary" onclick="buyNow()">Buy Now</button>
+    </div>
+
+    <p id="purchase-message" class="purchase-message"></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Coffee Haven</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById('year').innerText = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Coffee Heaven</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <h1 style="font-size: 250%;">Coffee Haven</h1>
+    <p class="tagline">Freshly brewed happiness ☕</p>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h2>Wake up your day with great coffee</h2>
+      <p>Single origin, handcrafted beverages, cozy vibes.</p>
+      <a class="btn" href="#products">Shop Coffee</a>
+    </div>
+    <img class="hero-img" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/a1/d5/bd/une-escale-parfaite-pour.jpg?w=900&h=500&s=1" alt="coffee shop" />
+  </section>
+
+  <!-- FEATURED -->
+  <section class="featured">
+    <h2>Featured</h2>
+    <div class="featured-grid">
+      <article class="featured-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7zRu9LRg4Xi8ibr217kRmfcDQCRVOAKTiA&s" alt="special blend" />
+        <h3>House Special Blend</h3>
+        <p>Medium roast with chocolate & caramel notes — customer favorite.</p>
+      </article>
+
+      <article class="featured-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnsh3iedPu6wXwxqJ4hdQRVsn9V7WoE7uy-g&s" alt="cold brew" />
+        <h3>Cold Brew</h3>
+        <p>Slow-steeped for 18 hours — smooth & low acidity.</p>
+      </article>
+
+      <article class="featured-card">
+        <img src="https://krbakes.com/cdn/shop/articles/Top_10_Trending_Pastry_Cakes_You_Need_to_Try.webp?v=1739364407&width=1920" alt="pastries" />
+        <h3>Fresh Pastries</h3>
+        <p>Daily baked croissants, muffins, and gluten-free options.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products">
+    <h2>Our Coffee</h2>
+
+    <div class="product-grid">
+      <!-- Product card template -->
+      <div class="product-card" data-name="Espresso" data-price="5.00" data-image="https://via.placeholder.com/300x200?text=Espresso">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3HJvcrLzw-cGHVum_NinyKRvXqEVNonvxlQ&s" alt="Espresso" />
+        <div class="product-body">
+          <h3>Espresso</h3>
+          <p class="desc">Strong and concentrated — perfect single-shot pick-me-up.</p>
+          <div class="meta">
+            <span class="price">₹300</span>
+            <div class="actions">
+              <select class="size-select">
+                <option value="single" data-mult="1">Single</option>
+                <option value="double" data-mult="1.8">Double (+80%)</option>
+              </select>
+              <input class="qty" type="number" min="1" value="1" />
+              <button class="btn add-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="Cappuccino" data-price="6.00" data-image="https://via.placeholder.com/300x200?text=Cappuccino">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQhhwRzfaBhP_yHxeFk5csfqqfxZqEHHNX3A&s" alt="Cappuccino" />
+        <div class="product-body">
+          <h3>Cappuccino</h3>
+          <p class="desc">Espresso with steamed milk and a thick frothy top.</p>
+          <div class="meta">
+            <span class="price">₹350</span>
+            <div class="actions">
+              <select class="size-select">
+                <option value="regular" data-mult="1">Regular</option>
+                <option value="large" data-mult="1.4">Large (+40%)</option>
+              </select>
+              <input class="qty" type="number" min="1" value="1" />
+              <button class="btn add-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="Mocha" data-price="7.00" data-image="https://via.placeholder.com/300x200?text=Mocha">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOCj_gHGzcoR4OYogtn-3igpzgFB-oFUJqDQ&s" alt="Mocha" />
+        <div class="product-body">
+          <h3>Mocha</h3>
+          <p class="desc">Chocolatey and creamy — a dessert in a cup.</p>
+          <div class="meta">
+            <span class="price">₹450</span>
+            <div class="actions">
+              <select class="size-select">
+                <option value="regular" data-mult="1">Regular</option>
+                <option value="large" data-mult="1.5">Large (+50%)</option>
+              </select>
+              <input class="qty" type="number" min="1" value="1" />
+              <button class="btn add-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- extra product to show variety -->
+      <div class="product-card" data-name="Latte" data-price="6.50" data-image="https://via.placeholder.com/300x200?text=Latte">
+        <img src="data:image/jpeg;base64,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" alt="Latte" />
+        <div class="product-body">
+          <h3>Latte</h3>
+          <p class="desc">Smooth espresso with steamed milk — customizable with flavors.</p>
+          <div class="meta">
+            <span class="price">₹275</span>
+            <div class="actions">
+              <select class="size-select">
+                <option value="regular" data-mult="1">Regular</option>
+                <option value="large" data-mult="1.4">Large (+40%)</option>
+              </select>
+              <input class="qty" type="number" min="1" value="1" />
+              <button class="btn add-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT / CONTACT -->
+  <section class="info">
+    <div class="about">
+      <h2>About Coffee Haven</h2>
+      <p>Locally roasted beans, sustainable sourcing, and friendly baristas. Open daily 7am - 6pm.</p>
+    </div>
+    <div class="contact">
+      <h3>Contact</h3>
+      <p>Email: hello@coffeehaven.email</p>
+      <p>Phone: +1 (555) 123-4567</p>
+      <p>Address: 3rd Floor, VR Mall, Mahesana, Gujarat</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Coffee Haven — made with ☕</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // small runtime: set copyright year
+  document.getElementById('year').innerText = new Date().getFullYear();
+</script>
+</body>
+</html>
